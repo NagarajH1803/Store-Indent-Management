@@ -1,32 +1,25 @@
-# === Build output ===
-target/
+# === Dependencies ===
+node_modules/
 
-# === IDE files ===
-.classpath
-.project
-.settings/
-.vscode/
-.idea/
-*.iml
+# === Next.js ===
+.next/
+out/
 
-# === Local server config ===
-.tomcat/
+# === Environment Variables ===
+.env.local
+.env*.local
 
 # === OS files ===
 Thumbs.db
 .DS_Store
 
-# === Maven wrapper (optional, keep if needed) ===
-# .mvn/
-
-# === Compiled files ===
-*.class
-*.war
-*.jar
-*.ear
-
-# === Secrets / credentials ===
-src/main/resources/db.properties
+# === IDE files ===
+.vscode/
+.idea/
 
 # === Logs ===
 *.log
+npm-debug.log*
+
+# === Misc ===
+*.tsbuildinfo
