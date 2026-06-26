@@ -90,6 +90,9 @@ export default function LoginPage() {
               <><i className="fas fa-sign-in-alt"></i> Sign In</>
             )}
           </button>
+          <div className="text-center mt-3">
+            <p className="subtitle" style={{margin: 0}}>Don't have an account? <a href="/register" style={{color: 'var(--gold)', textDecoration: 'none', fontWeight: '600'}}>Register Now</a></p>
+          </div>
         </form>
       </div>
     </div>

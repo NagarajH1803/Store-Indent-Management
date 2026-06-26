@@ -4,7 +4,7 @@ import { jwtVerify } from 'jose';
 const JWT_SECRET = new TextEncoder().encode(process.env.JWT_SECRET || 'shopms_secret_key_change_in_production_2024');
 const COOKIE_NAME = 'shopms_token';
 
-const publicPaths = ['/', '/login', '/api/auth/login'];
+const publicPaths = ['/', '/login', '/register', '/api/auth/login', '/api/auth/register'];
 
 export async function middleware(request) {
   const { pathname } = request.nextUrl;
